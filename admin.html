@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard - RoadFix</title>
+
+    <link rel="stylesheet" href="style.css">
+              <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+<body>
+
+
+    <!-- ================================
+         NAVBAR
+    ================================= -->
+
+    <header class="navbar">
+
+    <div class="logo">
+        🚧 RoadFix
+    </div>
+
+
+    <button
+        class="menu-toggle"
+        id="menuToggle">
+
+        ☰
+
+    </button>
+
+
+    <nav id="mainNav">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="report.html">
+            Report Damage
+        </a>
+
+        <a href="reports.html">
+            View Reports
+        </a>
+
+        <a href="track.html">
+            Track Report
+        </a>
+
+        <a href="login.html">
+            Admin
+        </a>
+
+    </nav>
+
+</header>
+
+    <!-- ================================
+         ADMIN SECTION
+    ================================= -->
+
+    <section class="admin-section">
+
+        <div class="admin-heading">
+
+            <p>
+                ADMIN PANEL
+            </p>
+
+            <h1>
+                RoadFix Dashboard
+            </h1>
+
+            <span>
+                Manage and track reported road damages.
+            </span>
+
+        </div>
+
+
+
+        <!-- ================================
+             STATISTICS
+        ================================= -->
+
+        <div class="admin-stats">
+
+
+            <div class="admin-stat">
+
+                <div class="admin-stat-icon">
+                    📋
+                </div>
+
+                <h2 id="adminTotal">
+                    0
+                </h2>
+
+                <p>
+                    Total Reports
+                </p>
+
+            </div>
+
+
+            <div class="admin-stat">
+
+                <div class="admin-stat-icon">
+                    ⏳
+                </div>
+
+                <h2 id="adminPending">
+                    0
+                </h2>
+
+                <p>
+                    Pending
+                </p>
+
+            </div>
+
+
+            <div class="admin-stat">
+
+                <div class="admin-stat-icon">
+                    🔧
+                </div>
+
+                <h2 id="adminProgress">
+                    0
+                </h2>
+
+                <p>
+                    In Progress
+                </p>
+
+            </div>
+
+
+            <div class="admin-stat">
+
+                <div class="admin-stat-icon">
+                    ✅
+                </div>
+
+                <h2 id="adminResolved">
+                    0
+                </h2>
+
+                <p>
+                    Resolved
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================================
+             REPORT MANAGEMENT
+        ================================= -->
+
+        <div class="admin-reports">
+
+
+            <div class="admin-reports-header">
+
+                <div>
+
+                    <h2>
+                        Report Management
+                    </h2>
+
+                    <p>
+                        Update the status of reported road issues.
+                    </p>
+
+                </div>
+
+
+                <button
+                    id="refreshReports"
+                    class="refresh-btn">
+
+                    🔄 Refresh
+
+                </button>
+                <button
+    id="logoutButton"
+    class="logout-btn">
+
+    🚪 Logout
+
+</button>
+
+            </div>
+
+
+
+            <!-- REPORT TABLE -->
+
+            <div class="admin-table-wrapper">
+
+                <table class="admin-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Report ID
+                            </th>
+
+                            <th>
+                                Damage
+                            </th>
+
+                            <th>
+                                Location
+                            </th>
+
+                            <th>
+                                Severity
+                            </th>
+
+                            <th>
+                                Date
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                            <th>
+                                Action
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="adminReportsBody">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- NO REPORTS -->
+
+            <div
+                id="adminNoReports"
+                class="admin-no-reports">
+
+                <div>
+                    📋
+                </div>
+
+                <h3>
+                    No Reports Available
+                </h3>
+
+                <p>
+                    Submitted reports will appear here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 RoadFix.
+            Road Damage Reporting System.
+        </p>
+          
+      <i class="fa-brands fa-facebook-f" style="margin-top:25px; font-size:28px;"></i>
+      <i class="fa-brands fa-instagram"  style="margin-top:25px; font-size:28px;"></i>
+      <i class="fa-brands fa-twitter" style="margin-top:25px; font-size:28px;"></i>
+
+    </footer>
+
+
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

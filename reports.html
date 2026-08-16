@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>View Reports - RoadFix</title>
+
+    <link rel="stylesheet" href="style.css">
+              <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+    <div class="logo">
+        🚧 RoadFix
+    </div>
+
+
+    <button
+        class="menu-toggle"
+        id="menuToggle">
+
+        ☰
+
+    </button>
+
+
+    <nav id="mainNav">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="report.html">
+            Report Damage
+        </a>
+
+        <a href="reports.html">
+            View Reports
+        </a>
+
+        <a href="track.html">
+            Track Report
+        </a>
+
+        <a href="login.html">
+            Admin
+        </a>
+
+    </nav>
+
+</header>
+
+
+    <!-- REPORTS SECTION -->
+
+    <section class="reports-section">
+
+        <div class="reports-header">
+
+            <p class="subtitle">
+                ROADFIX REPORTS
+            </p>
+
+            <h1>
+                Reported Road Damages
+            </h1>
+
+            <p>
+                View road damage reports submitted by users.
+            </p>
+
+        </div>
+
+
+        <!-- REPORT COUNT -->
+
+        <div class="report-count">
+
+            Total Reports:
+            <span id="reportCount">0</span>
+
+        </div>
+    <!-- ================================
+     SEARCH AND FILTER
+================================= -->
+
+<div class="filter-section">
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔎 Search by location or report ID"
+        >
+
+    </div>
+
+
+    <div class="filter-group">
+
+        <select id="damageFilter">
+
+            <option value="all">
+                All Damage Types
+            </option>
+
+            <option value="Pothole">
+                Pothole
+            </option>
+
+            <option value="Road Crack">
+                Road Crack
+            </option>
+
+            <option value="Broken Road">
+                Broken Road
+            </option>
+
+            <option value="Waterlogging">
+                Waterlogging
+            </option>
+
+            <option value="Damaged Bridge">
+                Damaged Bridge
+            </option>
+
+            <option value="Other">
+                Other
+            </option>
+
+        </select>
+
+
+        <select id="severityFilter">
+
+            <option value="all">
+                All Severity
+            </option>
+
+            <option value="Low">
+                Low
+            </option>
+
+            <option value="Medium">
+                Medium
+            </option>
+
+            <option value="High">
+                High
+            </option>
+
+            <option value="Critical">
+                Critical
+            </option>
+
+        </select>
+
+
+        <select id="statusFilter">
+
+            <option value="all">
+                All Status
+            </option>
+
+            <option value="Pending">
+                Pending
+            </option>
+
+            <option value="Under Review">
+                Under Review
+            </option>
+
+            <option value="In Progress">
+                In Progress
+            </option>
+
+            <option value="Resolved">
+                Resolved
+            </option>
+
+        </select>
+
+
+        <button
+            id="clearFilters"
+            class="clear-btn">
+
+            Clear Filters
+
+        </button>
+
+    </div>
+
+</div>
+ <div class="report-controls">
+
+    <input
+        type="text"
+        id="searchReport"
+        placeholder="🔎 Search by Report ID or Location">
+
+    <select id="statusFilter">
+
+        <option value="all">All Status</option>
+        <option value="Pending">Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Resolved">Resolved</option>
+
+    </select>
+
+    <select id="severityFilter">
+
+        <option value="all">All Severity</option>
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+
+    </select>
+
+    <select id="sortReports">
+
+        <option value="latest">Latest First</option>
+        <option value="oldest">Oldest First</option>
+
+    </select>
+
+</div>
+<div id="reportsContainer" class="reports-grid"></div>
+        <!-- REPORT CARDS -->
+
+        <div id="reportsContainer" class="reports-container">
+
+        </div>
+
+
+        <!-- NO REPORT MESSAGE -->
+
+        <div id="noReports" class="no-reports">
+
+            <div class="empty-icon">
+                📋
+            </div>
+
+            <h2>
+                No Reports Found
+            </h2>
+
+            <p>
+                There are no road damage reports yet.
+            </p>
+
+            <a href="report.html" class="btn primary-btn">
+                Report Road Damage
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 RoadFix. Road Damage Reporting System.
+        </p>
+        
+      <i class="fa-brands fa-facebook-f" style="margin-top:25px; font-size:28px;"></i>
+      <i class="fa-brands fa-instagram"  style="margin-top:25px; font-size:28px;"></i>
+      <i class="fa-brands fa-twitter" style="margin-top:25px; font-size:28px;"></i>
+
+
+    </footer>
+
+
+    <script src="reports.js"></script>
+
+</body>
+
+</html>

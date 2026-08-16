@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Track Report - RoadFix</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+    <div class="logo">
+        🚧 RoadFix
+    </div>
+
+
+    <button
+        class="menu-toggle"
+        id="menuToggle">
+
+        ☰
+
+    </button>
+
+
+    <nav id="mainNav">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="report.html">
+            Report Damage
+        </a>
+
+        <a href="reports.html">
+            View Reports
+        </a>
+
+        <a href="track.html">
+            Track Report
+        </a>
+
+        <a href="login.html">
+            Admin
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+    <!-- TRACK SECTION -->
+
+    <section class="track-section">
+
+
+        <div class="track-heading">
+
+            <p>
+                REPORT TRACKING
+            </p>
+
+            <h1>
+                Track Your Report
+            </h1>
+
+            <span>
+                Enter your Report ID to check the current status.
+            </span>
+
+        </div>
+
+
+
+        <!-- SEARCH BOX -->
+
+        <div class="track-search">
+
+            <input
+                type="text"
+                id="trackId"
+                placeholder="Enter Report ID e.g. RF123456"
+                autocomplete="off">
+
+
+            <button
+                id="trackButton">
+
+                🔎 Track Report
+
+            </button>
+
+        </div>
+
+
+
+        <!-- ERROR -->
+
+        <div
+            id="trackError"
+            class="track-error">
+
+            ❌ Report not found. Please check your Report ID.
+
+        </div>
+
+
+
+        <!-- RESULT -->
+
+        <div
+            id="trackResult"
+            class="track-result">
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 RoadFix.
+            Road Damage Reporting System.
+        </p>
+           
+      <i class="fa-brands fa-facebook-f" style="margin-top:25px; font-size:28px;"></i>
+      <i class="fa-brands fa-instagram"  style="margin-top:25px; font-size:28px;"></i>
+      <i class="fa-brands fa-twitter" style="margin-top:25px; font-size:28px;"></i>
+
+    </footer>
+
+
+
+    <script src="track.js"></script>
+
+</body>
+
+</html>

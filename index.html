@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>RoadFix - Road Damage Reporting System</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+
+    <!-- ================================
+         NAVBAR
+    ================================= -->
+
+    <header class="navbar">
+
+    <div class="logo">
+        🚧 RoadFix
+    </div>
+
+
+    <button
+        class="menu-toggle"
+        id="menuToggle">
+
+        ☰
+
+    </button>
+
+
+    <nav id="mainNav">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="report.html">
+            Report Damage
+        </a>
+
+        <a href="reports.html">
+            View Reports
+        </a>
+
+        <a href="track.html">
+            Track Report
+        </a>
+
+        <a href="login.html">
+            Admin
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+    <!-- ================================
+         HERO
+    ================================= -->
+
+    <section class="hero-section">
+
+        <div class="hero-content">
+
+
+            <p class="hero-small">
+                SMART ROAD DAMAGE REPORTING
+            </p>
+
+
+            <h1>
+                Report Road Damage.
+                <br>
+                <span>
+                    Make Roads Safer.
+                </span>
+            </h1>
+
+
+            <p class="hero-description">
+
+                Found a pothole, damaged road or
+                dangerous road condition?
+                Report it quickly and help your
+                community stay safe.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="report.html"
+                    class="hero-primary">
+
+                    🚧 Report Damage
+
+                </a>
+
+
+                <a
+                    href="track.html"
+                    class="hero-secondary">
+
+                    🔎 Track Report
+
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <div class="road-icon">
+                🛣️
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         STATISTICS
+    ================================= -->
+
+    <section class="home-stats">
+
+
+        <div class="home-stat">
+
+            <div class="home-stat-icon">
+                📋
+            </div>
+
+            <h2 id="homeTotal">
+                0
+            </h2>
+
+            <p>
+                Total Reports
+            </p>
+
+        </div>
+
+
+
+        <div class="home-stat">
+
+            <div class="home-stat-icon">
+                ⏳
+            </div>
+
+            <h2 id="homePending">
+                0
+            </h2>
+
+            <p>
+                Pending
+            </p>
+
+        </div>
+
+
+
+        <div class="home-stat">
+
+            <div class="home-stat-icon">
+                🔧
+            </div>
+
+            <h2 id="homeProgress">
+                0
+            </h2>
+
+            <p>
+                In Progress
+            </p>
+
+        </div>
+
+
+
+        <div class="home-stat">
+
+            <div class="home-stat-icon">
+                ✅
+            </div>
+
+            <h2 id="homeResolved">
+                0
+            </h2>
+
+            <p>
+                Resolved
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         HOW IT WORKS
+    ================================= -->
+
+    <section class="how-section">
+
+
+        <div class="section-title">
+
+            <p>
+                SIMPLE PROCESS
+            </p>
+
+            <h2>
+                How RoadFix Works
+            </h2>
+
+            <span>
+                Reporting road damage takes only a few simple steps.
+            </span>
+
+        </div>
+
+
+
+        <div class="how-cards">
+
+
+            <div class="how-card">
+
+                <div class="how-number">
+                    01
+                </div>
+
+                <div class="how-icon">
+                    📷
+                </div>
+
+                <h3>
+                    Find Damage
+                </h3>
+
+                <p>
+                    Identify a pothole, crack or
+                    other dangerous road condition.
+                </p>
+
+            </div>
+
+
+
+            <div class="how-card">
+
+                <div class="how-number">
+                    02
+                </div>
+
+                <div class="how-icon">
+                    📝
+                </div>
+
+                <h3>
+                    Submit Report
+                </h3>
+
+                <p>
+                    Provide the location, damage
+                    details and upload an image.
+                </p>
+
+            </div>
+
+
+
+            <div class="how-card">
+
+                <div class="how-number">
+                    03
+                </div>
+
+                <div class="how-icon">
+                    🔎
+                </div>
+
+                <h3>
+                    Track Progress
+                </h3>
+
+                <p>
+                    Use your Report ID to monitor
+                    the current status.
+                </p>
+
+            </div>
+
+
+
+            <div class="how-card">
+
+                <div class="how-number">
+                    04
+                </div>
+
+                <div class="how-icon">
+                    🛣️
+                </div>
+
+                <h3>
+                    Safer Roads
+                </h3>
+
+                <p>
+                    Follow the progress until the
+                    reported issue is resolved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         RECENT REPORTS
+    ================================= -->
+
+    <section class="recent-section">
+
+
+        <div class="section-title">
+
+            <p>
+                COMMUNITY REPORTS
+            </p>
+
+            <h2>
+                Recent Road Reports
+            </h2>
+
+            <span>
+                Latest road damage reports submitted by users.
+            </span>
+
+        </div>
+
+
+
+        <div
+            id="recentReports"
+            class="recent-reports">
+
+        </div>
+
+
+        <div class="view-all">
+
+            <a href="reports.html">
+
+                View All Reports →
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================
+         CTA
+    ================================= -->
+
+    <section class="home-cta">
+
+
+        <div>
+
+            <h2>
+                Spotted a damaged road?
+            </h2>
+
+            <p>
+                Your report can help make your
+                community safer.
+            </p>
+
+        </div>
+
+
+        <a
+            href="report.html"
+            class="cta-button">
+
+            Report Now →
+
+        </a>
+
+    </section>
+
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+
+    <footer>
+
+        <p>
+            © 2026 RoadFix.
+            Road Damage Reporting System.
+        </p>
+
+      <i class="fa-brands fa-facebook-f" style="margin-top:25px; font-size:28px;"></i>
+      <i class="fa-brands fa-instagram"  style="margin-top:25px; font-size:28px;"></i>
+      <i class="fa-brands fa-twitter" style="margin-top:25px; font-size:28px;"></i>
+
+    </footer>
+
+
+
+    <script src="home.js"></script>
+
+</body>
+
+</html>
